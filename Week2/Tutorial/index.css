@@ -1,0 +1,128 @@
+
+/* Basic styling for the whole page */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f7f5;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #26765c;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Navigation menu */
+nav {
+    background-color: #184d3c;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #c8f0dc;
+}
+
+/* Main content area */
+main {
+    width: 90%;
+    margin: 20px auto;
+}
+
+/* Sections */
+section, aside {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #26765c;
+}
+
+/* Welcome image */
+figure {
+    margin: 0;
+}
+
+figure img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+figcaption {
+    text-align: center;
+    margin-top: 8px;
+}
+
+/* Course cards - CSS Grid */
+.course-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.course {
+    background-color: #edf5f0;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.course img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* Resource list */
+li {
+    margin-bottom: 10px;
+}
+
+/* Video and audio */
+video {
+    width: 100%;
+    max-width: 600px;
+}
+
+audio {
+    width: 100%;
+    max-width: 400px;
+}
+
+/* Footer */
+footer {
+    background-color: #184d3c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsive design for smaller screens */
+@media screen and (max-width: 700px) {
+    main {
+        display: block;
+    }
+
+    .course-container {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+}

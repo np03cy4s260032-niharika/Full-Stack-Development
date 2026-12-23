@@ -1,0 +1,521 @@
+
+/* ========================================
+   GENERAL PAGE DESIGN
+======================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fff9fb;
+    color: #625765;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    color: #805b83;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+a {
+    color: #a45d91;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+
+/* ========================================
+   HEADER
+======================================== */
+
+header {
+    background: linear-gradient(135deg, #e8b8d8, #d7c4ed);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    color: white;
+    margin: 0;
+    font-size: 32px;
+}
+
+header p {
+    color: white;
+    margin: 8px 0 0;
+}
+
+
+/* ========================================
+   NAVIGATION
+======================================== */
+
+nav {
+    background-color: #f3d9ec;
+    padding: 14px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    color: #704b70;
+    display: inline-block;
+    padding: 8px 14px;
+    margin: 3px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #a45d91;
+}
+
+
+/* ========================================
+   MAIN CONTENT
+======================================== */
+
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 25px auto;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(160, 120, 160, 0.10);
+}
+
+section h2 {
+    margin-top: 0;
+    border-bottom: 2px solid #f0d5e9;
+    padding-bottom: 10px;
+}
+
+
+/* ========================================
+   WELCOME SECTION
+======================================== */
+
+#home {
+    text-align: center;
+}
+
+.introduction {
+    max-width: 850px;
+    margin: 15px auto 25px;
+}
+
+.welcome-images {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.welcome-images figure {
+    margin: 0;
+    width: 45%;
+}
+
+.welcome-images img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+figcaption {
+    color: #98749a;
+    padding: 8px;
+    font-style: italic;
+}
+
+
+/* ========================================
+   CONTENT LAYOUT AND SIDEBAR
+======================================== */
+
+.content-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+.learning-content {
+    min-width: 0;
+}
+
+aside {
+    background-color: white;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(160, 120, 160, 0.10);
+}
+
+aside h2,
+aside h3 {
+    color: #805b83;
+}
+
+
+/* ========================================
+   COURSE CARDS
+======================================== */
+
+.course-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.course {
+    background-color: #fff3fa;
+    border: 1px solid #f0d5e9;
+    border-radius: 12px;
+    padding: 18px;
+    flex: 1 1 220px;
+    text-align: center;
+}
+
+.course img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.course h3 {
+    margin-bottom: 8px;
+}
+
+.course p {
+    font-size: 14px;
+}
+
+.read-more {
+    display: inline-block;
+    background-color: #d9b5d8;
+    color: white;
+    padding: 9px 16px;
+    border-radius: 7px;
+    margin-top: 8px;
+}
+
+
+/* ========================================
+   COURSE POPUPS
+======================================== */
+
+.course-popup {
+    display: none;
+    position: fixed;
+    z-index: 200;
+    inset: 0;
+    background-color: rgba(70, 45, 70, 0.65);
+    padding: 25px;
+    overflow-y: auto;
+}
+
+.course-popup:target {
+    display: block;
+}
+
+.popup-content {
+    background-color: white;
+    max-width: 650px;
+    margin: 40px auto;
+    padding: 25px;
+    border-radius: 14px;
+}
+
+.popup-content h2 {
+    color: #805b83;
+}
+
+.close-popup {
+    display: inline-block;
+    color: #a45d91;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+
+/* ========================================
+   BEGINNER COURSES
+======================================== */
+
+#beginner-courses {
+    background-color: #fffafd;
+}
+
+
+/* ========================================
+   COURSE SUMMARIES
+======================================== */
+
+#beginner-courses ul,
+#resources ul,
+aside ul {
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+
+/* ========================================
+   MEDIA SECTION
+======================================== */
+
+video,
+audio {
+    display: block;
+    max-width: 100%;
+    margin: 15px 0 25px;
+}
+
+video {
+    width: 100%;
+    border-radius: 10px;
+}
+
+
+/* ========================================
+   WORKSHOP 4 RESOURCE SEARCH
+======================================== */
+
+#database-resources {
+    background-color: white;
+}
+
+#database-resources form {
+    margin-bottom: 18px;
+}
+
+#database-resources input,
+#database-resources select,
+#database-resources textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 7px 0 14px;
+    border: 1px solid #e4c9df;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+#database-resources button,
+#database-resources .button,
+.resource-actions a {
+    display: inline-block;
+    background-color: #d9b5d8;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 9px 15px;
+    margin: 5px 3px;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* SEARCH FORM ALIGNMENT */
+
+#database-resources .workshop4-search {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+#database-resources .workshop4-search input[type="search"] {
+    flex: 2 1 250px;
+    width: auto;
+    margin: 0;
+}
+
+#database-resources .workshop4-search select {
+    flex: 1 1 180px;
+    width: auto;
+    margin: 0;
+}
+
+#database-resources .workshop4-search button {
+    margin: 0;
+    white-space: nowrap;
+}
+
+#database-resources .workshop4-search a {
+    white-space: nowrap;
+}
+
+.resource-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 18px;
+}
+
+.resource-card {
+    background-color: #fff3fa;
+    border: 1px solid #f0d5e9;
+    border-radius: 10px;
+    padding: 15px;
+}
+
+.resource-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.resource-actions {
+    margin-top: 12px;
+}
+
+.pagination {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.pagination a,
+.pagination span {
+    display: inline-block;
+    padding: 7px 12px;
+    margin: 3px;
+    border-radius: 6px;
+    background-color: #f3d9ec;
+    color: #704b70;
+}
+
+
+/* ========================================
+   ADD AND EDIT RESOURCE FORMS
+======================================== */
+
+.resource-form {
+    max-width: 650px;
+    margin: 20px auto;
+}
+
+.resource-form label {
+    display: block;
+    font-weight: bold;
+    color: #805b83;
+    margin-top: 12px;
+}
+
+.resource-form input,
+.resource-form select,
+.resource-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #e4c9df;
+    border-radius: 7px;
+    margin-top: 5px;
+    font-family: inherit;
+}
+
+.resource-form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.resource-form button {
+    background-color: #d9b5d8;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 10px 18px;
+    margin-top: 15px;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+
+/* ========================================
+   FOOTER
+======================================== */
+
+footer {
+    background: linear-gradient(135deg, #d7c4ed, #e8b8d8);
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media screen and (max-width: 768px) {
+
+    main {
+        width: 95%;
+    }
+
+    .content-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .welcome-images figure {
+        width: 100%;
+    }
+
+    nav a {
+        padding: 7px 9px;
+    }
+
+    .course {
+        flex: 1 1 100%;
+    }
+
+    #database-resources .workshop4-search {
+        flex-wrap: wrap;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    section {
+        padding: 17px;
+    }
+
+    nav a {
+        display: block;
+    }
+
+    .popup-content {
+        padding: 18px;
+        margin: 15px auto;
+    }
+}

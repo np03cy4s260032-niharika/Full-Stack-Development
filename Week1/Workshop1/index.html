@@ -1,0 +1,342 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Niharika Khadka Website</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- Website Header -->
+    <header>
+        <h1>Niharika Khadka Website</h1>
+        <p>Your place to learn new things</p>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#resources">Resources</a>
+        <a href="#media">Media</a>
+        <a href="#about">About</a>
+    </nav>
+
+    <main>
+
+        <!-- Welcome Section -->
+        <section id="home">
+            <h2>Welcome to StudyNest!</h2>
+
+            <p class="introduction">
+                Hello! I'm Niharika Khadka, and welcome to my learning
+                platform. This website is created to make learning easier,
+                more interesting and accessible for students. Here, you can
+                explore different learning areas, discover useful educational
+                resources, and improve your knowledge and skills.
+                I hope you enjoy exploring my website!
+            </p>
+
+            <div class="welcome-images">
+
+                <figure>
+                    <img src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?w=800"
+                         alt="Students studying together">
+                    <figcaption>Learning together</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=800"
+                         alt="Student writing study notes">
+                    <figcaption>Making learning easier</figcaption>
+                </figure>
+
+            </div>
+        </section>
+
+        <div class="content-layout">
+
+            <div class="learning-content">
+
+                <!-- Courses Section -->
+                <section id="courses">
+                    <h2>Our Learning Courses</h2>
+
+                    <p>
+                        Explore our learning topics below. Click on
+                        Learn More to discover details about each course.
+                    </p>
+
+                    <div class="course-container">
+
+                        <!-- Web Development -->
+                        <article class="course">
+                            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800"
+                                 alt="Computer and programming">
+
+                            <h3>Web Development</h3>
+
+                            <p>
+                                Learn the basics of creating websites
+                                and web pages.
+                            </p>
+
+                            <a href="#web-details" class="read-more">
+                                Learn More
+                            </a>
+                        </article>
+
+                        <!-- Computer Networks -->
+                        <article class="course">
+                            <img src="https://iicteducation.com/wp-content/uploads/2023/09/computer.jpg"
+                                 alt="Computer network technology">
+
+                            <h3>Computer Networks</h3>
+
+                            <p>
+                                Understand how computers connect
+                                and communicate with each other.
+                            </p>
+
+                            <a href="#network-details" class="read-more">
+                                Learn More
+                            </a>
+                        </article>
+
+                        <!-- Study Skills -->
+                        <article class="course">
+                            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800"
+                                 alt="Study planning notebook">
+
+                            <h3>Study Skills</h3>
+
+                            <p>
+                                Develop better learning habits
+                                and improve your study routine.
+                            </p>
+
+                            <a href="#study-details" class="read-more">
+                                Learn More
+                            </a>
+                        </article>
+
+                    </div>
+                </section>
+
+                <!-- Web Development Popup -->
+                <div id="web-details" class="course-popup">
+                    <div class="popup-content">
+
+                        <a href="#courses" class="close-popup">× Close</a>
+
+                        <h2>Web Development</h2>
+
+                        <p>
+                            Web development is the process of creating
+                            websites using different programming languages
+                            and tools. It helps us build attractive,
+                            useful and interactive websites.
+                        </p>
+
+                        <h3>Topics Covered</h3>
+
+                        <ul>
+                            <li><strong>HTML:</strong> Used to create the structure of websites.</li>
+                            <li><strong>CSS:</strong> Used to style and design web pages.</li>
+                            <li><strong>JavaScript:</strong> Used to add interactive features.</li>
+                        </ul>
+
+                        <h3>Why Learn Web Development?</h3>
+
+                        <p>
+                            Learning web development helps students
+                            understand how websites are designed
+                            and created. It also develops creativity
+                            and problem-solving skills.
+                        </p>
+
+                        <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development"
+                           target="_blank">
+                            Explore Web Development
+                        </a>
+
+                    </div>
+                </div>
+
+                <!-- Computer Networks Popup -->
+                <div id="network-details" class="course-popup">
+                    <div class="popup-content">
+
+                        <a href="#courses" class="close-popup">× Close</a>
+
+                        <h2>Computer Networks</h2>
+
+                        <p>
+                            Computer networking allows computers and
+                            other devices to connect, share information
+                            and communicate with each other.
+                        </p>
+
+                        <h3>Topics Covered</h3>
+
+                        <ul>
+                            <li><strong>LAN:</strong> Local Area Network.</li>
+                            <li><strong>WAN:</strong> Wide Area Network.</li>
+                            <li><strong>Routers:</strong> Connect different networks.</li>
+                            <li><strong>Switches:</strong> Connect devices within a network.</li>
+                            <li><strong>Wi-Fi:</strong> Allows wireless network connections.</li>
+                        </ul>
+
+                        <h3>Why Learn Computer Networks?</h3>
+
+                        <p>
+                            Learning about networks helps students
+                            understand how the internet works and
+                            how different devices communicate
+                            with each other.
+                        </p>
+
+                        <a href="https://www.cisco.com/site/us/en/learn/topics/networking/what-is-computer-networking.html"
+                           target="_blank">
+                            Explore Computer Networks
+                        </a>
+
+                    </div>
+                </div>
+
+                <!-- Study Skills Popup -->
+                <div id="study-details" class="course-popup">
+                    <div class="popup-content">
+
+                        <a href="#courses" class="close-popup">× Close</a>
+
+                        <h2>Study Skills</h2>
+
+                        <p>
+                            Study skills are techniques that help
+                            students learn effectively, manage their
+                            time and improve their understanding.
+                        </p>
+
+                        <h3>Topics Covered</h3>
+
+                        <ul>
+                            <li><strong>Time Management:</strong> Organising study time.</li>
+                            <li><strong>Note-taking:</strong> Recording important information.</li>
+                            <li><strong>Goal Setting:</strong> Creating learning targets.</li>
+                            <li><strong>Active Learning:</strong> Taking part in the learning process.</li>
+                            <li><strong>Revision:</strong> Reviewing lessons regularly.</li>
+                        </ul>
+
+                        <h3>Why Are Study Skills Important?</h3>
+
+                        <p>
+                            Good study skills help students stay organised,
+                            focused and confident. They also make learning
+                            easier and more effective.
+                        </p>
+
+                        <a href="https://www.khanacademy.org/"
+                           target="_blank">
+                            Explore Study Resources
+                        </a>
+
+                    </div>
+                </div>
+
+                <!-- Resources Section -->
+                <section id="resources">
+                    <h2>Learning Resources</h2>
+
+                    <p>
+                        These websites provide useful information
+                        and learning materials for students.
+                    </p>
+
+                    <ul>
+                        <li>
+                            <a href="https://www.w3schools.com/"
+                               target="_blank">
+                                W3Schools
+                            </a>
+                            - Learn HTML, CSS and programming.
+                        </li>
+
+                        <li>
+                            <a href="https://developer.mozilla.org/"
+                               target="_blank">
+                                MDN Web Docs
+                            </a>
+                            - Explore web development tutorials.
+                        </li>
+
+                        <li>
+                            <a href="https://www.khanacademy.org/"
+                               target="_blank">
+                                Khan Academy
+                            </a>
+                            - Access free educational lessons.
+                        </li>
+                    </ul>
+                </section>
+
+                <!-- Media Section -->
+                <section id="media">
+                    <h2>Learning Media</h2>
+
+                    <h3>Educational Video</h3>
+
+                    <video controls>
+                        <source
+                            src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+                            type="video/mp4">
+                        Your browser does not support video.
+                    </video>
+
+                    <h3>Learning Audio</h3>
+
+                    <audio controls>
+                        <source
+                            src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3"
+                            type="audio/mpeg">
+                        Your browser does not support audio.
+                    </audio>
+                </section>
+
+            </div>
+
+            <!-- Sidebar -->
+            <aside id="about">
+                <h2>Study Tips</h2>
+
+                <ul>
+                    <li>Make a daily study timetable.</li>
+                    <li>Take short breaks while studying.</li>
+                    <li>Keep your notes organised.</li>
+                    <li>Revise lessons regularly.</li>
+                    <li>Practise what you learn.</li>
+                </ul>
+
+                <h3>About StudyNest</h3>
+
+                <p>
+                    StudyNest is a student learning platform
+                    designed to make education simple,
+                    useful and enjoyable.
+                </p>
+            </aside>
+
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>Niharika Khadka Website - Student Learning Platform</p>
+        <p>Created for Week 1 Workshop</p>
+    </footer>
+
+</body>
+</html>
