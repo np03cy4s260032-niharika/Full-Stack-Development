@@ -1,0 +1,26 @@
+#title {
+	color: green;
+	text-align: center;
+	text-decoration: underline;
+}
+#form {
+	text-align: center;
+}
+#table {
+	margin: 0 auto;
+}
+table,
+th,
+td {
+	border: 1px green;
+	border-collapse: collapse;
+	text-align: center;
+}
+th,
+td {
+	padding: 10px;
+}
+th {
+	background-color: lightgray;
+	color: white;
+}
